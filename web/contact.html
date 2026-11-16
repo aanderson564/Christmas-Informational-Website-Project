@@ -25,8 +25,23 @@
     <p>If you have any questions about this website or you just want to say
     merry christmas, use the form below to send me a message.</p>
 
-    <p>i am going to add a form here where you can message me
-    (not finished yet)</p>
+    <form id="contact-form">
+      <label for="name">Your name</label>
+      <input type="text" id="name" name="name">
+      <p class="error" id="name-error"></p>
+
+      <label for="email">Your email</label>
+      <input type="text" id="email" name="email">
+      <p class="error" id="email-error"></p>
+
+      <label for="message">Your message</label>
+      <textarea id="message" name="message" rows="5"></textarea>
+      <p class="error" id="message-error"></p>
+
+      <button type="submit">Send message</button>
+    </form>
+
+    <p id="success-message"></p>
 
   </main>
   <footer>
@@ -34,5 +49,6 @@
     <p>More about christmas:
     <a href="https://en.wikipedia.org/wiki/Christmas">Wikipedia - Christmas</a> | <a href="https://www.history.com/topics/holidays/christmas">History.com - Christmas</a></p>
   </footer>
+  <script src="script.js"></script>
 </body>
 </html>
