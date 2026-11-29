@@ -16,26 +16,18 @@ header {
 }
 
 .logo {
-  font-size: 24px;
+  font-size: 26px;
   font-weight: bold;
   color: white;
   text-decoration: none;
 }
 
-nav ul {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-}
-
-nav li {
-  display: inline;
-}
-
-nav a {
+footer a {
   color: white;
-  text-decoration: none;
-  margin-right: 12px;
+}
+
+footer a {
+  color: white;
 }
 
 footer a {
@@ -55,31 +47,7 @@ nav li {
 nav a {
   color: white;
   text-decoration: none;
-  margin-right: 12px;
-}
-
-footer a {
-  color: white;
-}
-
-nav ul {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-}
-
-nav li {
-  display: inline;
-}
-
-nav a {
-  color: white;
-  text-decoration: none;
-  margin-right: 12px;
-}
-
-footer a {
-  color: white;
+  margin-right: 15px;
 }
 
 main {
