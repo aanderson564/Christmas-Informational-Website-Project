@@ -1,7 +1,9 @@
 // this is the javascript for the contact form
 // it checks the form before it gets sent
 
-function checkForm() {
+function checkForm(event) {
+  // this stops the form from reloading the page
+  event.preventDefault();
   var name = document.getElementById("name").value;
   var email = document.getElementById("email").value;
   var message = document.getElementById("message").value;
