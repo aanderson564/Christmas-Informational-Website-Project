@@ -114,3 +114,20 @@ footer {
   text-align: center;
   padding: 15px;
 }
+
+/* i thought this blue looked nice: #7ec8e3 */
+
+@media (max-width: 600px) {
+  body {
+    font-size: 16px;
+  }
+
+  main {
+    padding: 12px;
+  }
+
+  nav a {
+    display: inline-block;
+    padding: 12px 2px;
+  }
+}
