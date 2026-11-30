@@ -41,7 +41,7 @@ function checkForm() {
 
   // show the thank you message
   var success = document.getElementById("success-message");
-  success.textContent = "Thanks " + name + "! I got your message.";
+  success.textContent = "thanks " + name + " i got your message";
   document.getElementById("contact-form").style.display = "none";
 
   return true;
